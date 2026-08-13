@@ -1,0 +1,3 @@
+- .hpp ou .h : declaration des methode / fonction 
+- cpp : utilisation des methode 
+- Compilation : g++ main.cpp Personne.cpp -o programme

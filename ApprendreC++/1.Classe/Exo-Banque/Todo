@@ -1,0 +1,13 @@
+# Gestion de mvnt d'un banque 
+- Profil d'un user 
+    - num Compte 
+    - nom 
+    - solde 
+- liste des compte
+- Mouvements 
+    - deposer 
+    - retirer 
+    - transferer  
+- gerer les erreur 
+    - les retrait ou transfert supperieur au solde 
+    - les autre erreur 
