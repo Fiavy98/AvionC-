@@ -6,15 +6,19 @@
 class Point
 {
 private:
-    int x;
-    int y;
-    int z;
+    double x;
+    double y;
+    double z;
 
 public:
-    Point(int x,int y,int z);
-    int getX();
-    int getY();
-    int getZ();
+    Point(double x,double y,double z);
+    double getX();
+    double getY();
+    double getZ();
+
+    void setX(double x);
+    void setY(double y);
+    void setZ(double z);
 };
 
 

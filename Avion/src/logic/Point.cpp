@@ -1,17 +1,33 @@
 #include "Point.hpp"
 
-Point::Point(int x, int y, int z)
+Point::Point(double x, double y, double z)
     : x(x), y(y), z(z)
 {
 }
 
 
-int Point::getX(){
+double Point::getX(){
     return x;
 }
-int Point::getY(){
+double Point::getY(){
     return y;
 }
-int Point::getZ(){
+double Point::getZ(){
     return z;
+}
+
+
+void Point::setX(double x)
+{
+    this->x = x;
+}
+
+void Point::setY(double y)
+{
+    this->y = y;
+}
+
+void Point::setZ(double z)
+{
+    this->z = z;
 }
